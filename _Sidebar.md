@@ -2,7 +2,7 @@
 
 ## [**Home**](https://github.com/DiegoR03/ProefProeveVeluwe/wiki)
 
-## **Concepten**
+## **Ontwerp**
 * [Game Concept](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Game-Concept)
 
 ## **Opbouw van het Project**
