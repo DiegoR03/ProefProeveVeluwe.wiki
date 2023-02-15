@@ -74,13 +74,11 @@ Use a namespace to ensure your scoping of classes/enum/interface/etc won't confl
 All Public Functions Should Have A Summary
 Simply, any function that has an access modifier of Public should have its summary filled out.
 
-/// <summary>
-/// Fire a gun
-/// </summary>
 public void Fire()
-{
-// Fire the gun.
-}
+
+ {
+  // Fire the gun.
+ }
 
 ## Commenting
 
