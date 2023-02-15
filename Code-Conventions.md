@@ -64,7 +64,7 @@ namespace ProjectName
       {
         // ...
       }
-    }
+   }
 }
 
 ## Scripting Templates
