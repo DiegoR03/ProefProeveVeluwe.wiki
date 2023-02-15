@@ -9,6 +9,7 @@
 
 ## **Opbouw van het Project**
 * [Notulen](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Notule)
+* [Code Conventions](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Code-Conventions)
 
 ## **Dev Documentatie**
 
