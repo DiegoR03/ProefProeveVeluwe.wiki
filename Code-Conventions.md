@@ -27,9 +27,9 @@ The only exception is serialized or public UnityEvent which should always be dec
 
      namespace ProjectName
      {	
-	       /// <summary>  
-	       /// Brief summary of what the class does
-	       /// </summary>
+	     /// <summary>  
+	     /// Brief summary of what the class does
+	     /// </summary>
     	public class Account
     	{
      	 [Tooltip("Public variables set in the Inspector, should have a Tooltip")]
