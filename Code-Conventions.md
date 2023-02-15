@@ -5,29 +5,26 @@ Source files should contain only one public type, although multiple internal cla
 Source files should be given the name of the public class in the file.
 Organize namespaces with a clearly defined structure,
 Class members should be alphabetized, and grouped into sections:
-* Constant Fields
-* Static Fields
-* Fields
-* Constructors
-* Properties
-* Events / Delegates
-* LifeCycle Methods (Awake, OnEnable, OnDisable, OnDestroy)
-* Public Methods
-* Private Methods
-* Nested types
+* Constant Fields.
+* Static Fields.
+* Fields.
+* Constructors.
+* Properties.
+* Events / Delegates.
+* LifeCycle Methods (Awake, OnEnable, OnDisable, OnDestroy).
+* Public Methods.
+* Private Methods.
+* Nested types.
 Within each of these groups order by access:
-* public
-* serializedFields
-* internal
-* protected
-* private
+* public.
+* serializedFields.
+* internal.
+* protected.
+* private.
+
 The only exception is serialized or public UnityEvent which should always be declared under everything else. this is to make the inspector more organized.
 
-   namespace ProjectName
-   {
-	/// <summary>  
-	/// Brief summary of what the class does
-	/// </summary>
+
     public class Account
     {
       [Tooltip("Public variables set in the Inspector, should have a Tooltip")]
@@ -54,7 +51,8 @@ The only exception is serialized or public UnityEvent which should always be dec
             
       public Awake()
       {
-        // ...
+        //...
+
       }
       
       #endregion
@@ -65,7 +63,6 @@ The only exception is serialized or public UnityEvent which should always be dec
         // ...
       }
     }
-  }
 
 ## Scripting Templates
 
