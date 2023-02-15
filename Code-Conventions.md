@@ -1,25 +1,25 @@
-Class Organization
+## # Class Organization
 Classes should be organized with the reader in mind rather than the writer. Since most readers will be using the public interface of the class
 Source files should contain only one public type, although multiple internal classes are allowed.
 Source files should be given the name of the public class in the file.
 Organize namespaces with a clearly defined structure,
 Class members should be alphabetized, and grouped into sections:
-Constant Fields
-Static Fields
-Fields
-Constructors
-Properties
-Events / Delegates
-LifeCycle Methods (Awake, OnEnable, OnDisable, OnDestroy)
-Public Methods
-Private Methods
-Nested types
+* Constant Fields
+* Static Fields
+* Fields
+* Constructors
+* Properties
+* Events / Delegates
+* LifeCycle Methods (Awake, OnEnable, OnDisable, OnDestroy)
+* Public Methods
+* Private Methods
+* Nested types
 Within each of these groups order by access:
-public
-serializedFields
-internal
-protected
-private
+* public
+* serializedFields
+* internal
+* protected
+* private
 The only exception is serialized or public UnityEvent which should always be declared under everything else. this is to make the inspector more organized.
 
 namespace ProjectName
