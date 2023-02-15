@@ -11,6 +11,7 @@
 * [Notulen](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Notule)
 * [Code Conventions](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Code-Conventions)
 * [Agile Planning](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Agile-Planning)
+* [Gitflow](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Gitflow)
 
 ## **Dev Documentatie**
 
