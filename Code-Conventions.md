@@ -25,44 +25,50 @@ Within each of these groups order by access:
 The only exception is serialized or public UnityEvent which should always be declared under everything else. this is to make the inspector more organized.
 
 
-    public class Account
-    {
-      [Tooltip("Public variables set in the Inspector, should have a Tooltip")]
-      public static string BankName;
+     namespace ProjectName
+     {	
+	       /// <summary>  
+	       /// Brief summary of what the class does
+	       /// </summary>
+    	public class Account
+    	{
+     	 [Tooltip("Public variables set in the Inspector, should have a Tooltip")]
+     	 public static string BankName;
       
-	  /// <summary>  
-	  /// They should also have a summary
-	  /// </summary>
-      public static decimal Reserves;
+		  /// <summary>  
+		  /// They should also have a summary
+		  /// </summary>
+    	 public static decimal Reserves;
  
-      public string BankName;
-      public const string ShippingType = "DropShip";
+     	 public string BankName;
+     	 public const string ShippingType = "DropShip";
       
-      private float _timeToDie;
+     	 private float _timeToDie;
       
-      // UnityEvents should always be defined last. this is to make the editor look more readable.
-      public UnityEvent onOpened = new();
-      public UnityEvent onClosed = new();
+     	 // UnityEvents should always be defined last. this is to make the editor look more readable.
+    	 public UnityEvent onOpened = new();
+     	 public UnityEvent onClosed = new();
 	 
-      public string Number {get; set;}
-      public DateTime DateOpened {get; set;}
-      public DateTime DateClosed {get; set;}
-      public decimal Balance {get; set;}
+    	 public string Number {get; set;}
+    	 public DateTime DateOpened {get; set;}
+     	 public DateTime DateClosed {get; set;}
+     	 public decimal Balance {get; set;}
             
-      public Awake()
-      {
-        //...
+     	 public Awake()
+     	 {
+     	   //...
 
-      }
+     	 }
       
-      #endregion
-	  #region Public Methods
+     	 #endregion
+		  #region Public Methods
 	  
-      public AddObjectToBank()
-      {
-        // ...
-      }
-    }
+    	  public AddObjectToBank()
+    	  {
+    	    // ...
+    	  }
+   	  }
+	}
 
 ## Scripting Templates
 
@@ -74,11 +80,10 @@ Use a namespace to ensure your scoping of classes/enum/interface/etc won't confl
 All Public Functions Should Have A Summary
 Simply, any function that has an access modifier of Public should have its summary filled out.
 
-public void Fire()
-
- {
-  // Fire the gun.
- }
+       public void Fire()
+       {
+         // Fire the gun.
+       }
 
 ## Commenting
 
