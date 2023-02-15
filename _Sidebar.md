@@ -5,6 +5,7 @@
 ## **Ontwerp**
 * [Game Concept](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Game-Concept)
 * [Functioneel Ontwerp](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Functioneel-Ontwerp)
+* [Technisch Ontwerp](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Technisch-Ontwerp)
 
 ## **Opbouw van het Project**
 * [Notulen](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Notule)
