@@ -23,8 +23,8 @@ Within each of these groups order by access:
 * private
 The only exception is serialized or public UnityEvent which should always be declared under everything else. this is to make the inspector more organized.
 
- namespace ProjectName
- {
+   namespace ProjectName
+   {
 	/// <summary>  
 	/// Brief summary of what the class does
 	/// </summary>
@@ -65,7 +65,7 @@ The only exception is serialized or public UnityEvent which should always be dec
         // ...
       }
     }
- }
+  }
 
 ## Scripting Templates
 
