@@ -4,7 +4,7 @@ Op deze pagina komen de notulen te staan!
 ***
 ## Stand-up/downs:
 
-###[16-02-2023] 
+### 16-02-2023 
 > Besproken met het team over de Userstories en individuele opdrachten.
 >  We hebben de trello bijgewerkt.
 >  Er is ook verwarring besproken over het project. Er stonden andere details over het project dan in de briefing was opgegeven
