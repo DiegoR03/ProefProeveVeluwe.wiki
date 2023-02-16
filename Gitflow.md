@@ -8,9 +8,13 @@
 
 ### Waar staat het eind product? En hoe behandelen wij een conflict?
 
-### Wie is waar verantwoordelijk voor? 
+### Wie is waar verantwoordelijk voor?
+* Lead Artist: Lucas
+* Lead Developer: Bob
+ 
 
 ### Werken wij al met pull requests? Wie keurt deze goed? 
+Wij werken met pull requests vanuit github! Deze worden goedgekeurd door de Lead Developer.
 
 ### Welke assets worden gecommit? En wat houden wij buiten de repo?
 
