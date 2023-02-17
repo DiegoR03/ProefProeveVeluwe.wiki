@@ -14,8 +14,6 @@ var DistanceNotificationChannel = new AndroidNotificationChannel
 AndroidNotificationCenter.RegisterNotificationChannel(DistanceNotificationChannel);
 ```
 
-<img width="594" alt="image" src="https://user-images.githubusercontent.com/51416880/219604885-1dc33906-c7f5-4ffa-98ad-4e22bc47ecdd.png">
-
 Specificaties voor de ```AndroidNotificationChannel``` Struct <br />
 ID = Hiermee kunnen wij aangeven via welke kanaal de notificatie doorgestuurd moet worden. <br />
 Name = Is de naam die in de telefoon getoond wordt van de notificatie kanaal. <br />
