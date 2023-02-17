@@ -18,7 +18,7 @@ Op deze pagina komen de notulen te staan!
 > Wij zullen ook aan een prototype werken zodat wij deze kunnen testen voor 13:00.
 
 > Standdown:
-> De artists hebben gewerkt aan de persoonlijke opdrachten. Er is een block-out gemaakt van het project met wat sprites erbij!
+> De artists hebben gewerkt aan de persoonlijke opdrachten. Er is een block-out gemaakt van het project met wat sprites erbij en er zijn schetsen gemaakt van en enviroment en dieren!
 > Er zijn door het hele team To-do's gemaakt.
 > De developers hebben een Notificatie systeem gemaakt, aan de waypoints gewerkt voor de coordinaten van de locaties en gewerkt aan het prototype van de build.
 > Verder is er ook gewerkt aan de documentatie van het project.
