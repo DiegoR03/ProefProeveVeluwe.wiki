@@ -2,7 +2,7 @@
 
 Via de Mobile Notifications package kunnen wij notificaties door sturen naar de gebruikers mobiel. Door gebruik te maken van de ```AndroidNotificationChannel``` Struct kan de gebruiker zelf aan of uit zetten welke notificaties ze binnen krijgen en wij notificaties kunnen sorteren. Via de ```AndroidNotificationCenter.RegisterNotificationChannel(AndroidNotificationChannel channel)``` functie wodrt deze kanaal toegevoegd aan de telefoon.
 
-```
+```cs
 var DistanceNotificationChannel = new AndroidNotificationChannel
 {
     Id = DistanceNotication,
@@ -13,6 +13,7 @@ var DistanceNotificationChannel = new AndroidNotificationChannel
 
 AndroidNotificationCenter.RegisterNotificationChannel(DistanceNotificationChannel);
 ```
+^^^This is the creationg of a notification channel^^^
 
 Specificaties voor de ```AndroidNotificationChannel``` Struct <br />
 ID = Hiermee kunnen wij aangeven via welke kanaal de notificatie doorgestuurd moet worden. <br />
@@ -24,7 +25,7 @@ Importance = is hoe belangrijk de notificatie is (dit zullen we meestal op High 
 
 Via de AndroidNotification struct kunnen wij een notificatie in elkaar zetten en doorsturen via de ```AndroidNotificationCenter.SendNotification(AndroidNotification notification, string channelId)``` function.
 
-```
+```Cs
 var ClostToWaypointNotification = new AndroidNotification
 {
     Title = "Veluwe Picknic",
@@ -34,6 +35,8 @@ var ClostToWaypointNotification = new AndroidNotification
 };
 
 AndroidNotificationCenter.SendNotification(ClostToWaypointNotification, DistanceNotication);
+
+This is the creation of a notification
 ```
 
 Specificaties voor de ```AndroidNotification``` Struct <br />
