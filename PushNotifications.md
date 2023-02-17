@@ -2,7 +2,8 @@
 
 Via de Mobile Notifications package kunnen wij notificaties door sturen naar de gebruikers mobiel. Door gebruik te maken van de ```AndroidNotificationChannel``` Struct kan de gebruiker zelf aan of uit zetten welke notificaties ze binnen krijgen en wij notificaties kunnen sorteren. Via de ```AndroidNotificationCenter.RegisterNotificationChannel(AndroidNotificationChannel channel)``` functie wodrt deze kanaal toegevoegd aan de telefoon.
 
-```var DistanceNotificationChannel = new AndroidNotificationChannel
+```
+var DistanceNotificationChannel = new AndroidNotificationChannel
 {
     Id = DistanceNotication,
     Name = "Afstand Notficatie",
