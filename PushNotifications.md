@@ -14,13 +14,14 @@ Importance = is hoe belangrijk de notificatie is (dit zullen we meestal op High 
 
 Via de AndroidNotification struct kunnen wij een notificatie in elkaar zetten en doorsturen via de ```AndroidNotificationCenter.SendNotification(AndroidNotification notification, string channelId)``` function
 
-<img width="570" alt="image" src="https://user-images.githubusercontent.com/51416880/219608170-bfb4509b-5690-4c95-b5fb-8f21f456ada0.png">
+<img width="582" alt="image" src="https://user-images.githubusercontent.com/51416880/219612428-2a6c4799-a14a-40da-9301-f8af526c9c35.png">
 
 Specificaties voor de AndroidNotification Struct <br />
 Title = Dit is de text boven aan het bericht in dikkegedrukte text <br />
 Text = Dit is het echte bericht onder de titel <br />
 SmallIcon = De small icon is de icon naast de notificatie om aan te geven welke app dit stuurt <br />
-LargeIcon = De large icon heeft dezelfde functie als de small maar voor de situatie waarbij de icoon meer zichtbaar is <br />
-<img width="582" alt="image" src="https://user-images.githubusercontent.com/51416880/219612428-2a6c4799-a14a-40da-9301-f8af526c9c35.png">
+LargeIcon = De large icon heeft dezelfde functie als de small maar voor de situatie waarbij de icoon meer zichtbaar is
+
+![image](https://user-images.githubusercontent.com/51416880/219605429-02234cdf-9b28-4b8e-b6ba-526077e45475.png)
 
 
