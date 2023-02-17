@@ -35,9 +35,8 @@ var ClostToWaypointNotification = new AndroidNotification
 };
 
 AndroidNotificationCenter.SendNotification(ClostToWaypointNotification, DistanceNotication);
-
-This is the creation of a notification
 ```
+^^^This is the creation of a notification^^^
 
 Specificaties voor de ```AndroidNotification``` Struct <br />
 Title = Dit is de text boven aan het bericht in dikkegedrukte text. <br />
