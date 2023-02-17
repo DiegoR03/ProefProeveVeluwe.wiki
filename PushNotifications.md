@@ -16,7 +16,7 @@ Via de AndroidNotification struct kunnen wij een notificatie in elkaar zetten en
 
 <img width="582" alt="image" src="https://user-images.githubusercontent.com/51416880/219612428-2a6c4799-a14a-40da-9301-f8af526c9c35.png">
 
-Specificaties voor de AndroidNotification Struct <br />
+Specificaties voor de ```AndroidNotification``` Struct <br />
 Title = Dit is de text boven aan het bericht in dikkegedrukte text <br />
 Text = Dit is het echte bericht onder de titel <br />
 SmallIcon = De small icon is de icon naast de notificatie om aan te geven welke app dit stuurt <br />
