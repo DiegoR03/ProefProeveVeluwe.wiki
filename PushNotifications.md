@@ -1,6 +1,6 @@
 # PushNotifications
 
-Via de Mobile Notifications package kunnen wij notificaties door sturen naar de gebruikers mobiel. Door gebruik te maken van de ```AndroidNotificationChannel``` Struct kan de gebruiker zelf aan of uit zetten welke notificaties ze binnen krijgen en wij notificaties kunnen soorteren. Via de ```AndroidNotificationCenter.RegisterNotificationChannel(AndroidNotificationChannel channel)``` functie kunnen wij deze kanaal toevoegen aan de telefoon.
+Via de Mobile Notifications package kunnen wij notificaties door sturen naar de gebruikers mobiel. Door gebruik te maken van de ```AndroidNotificationChannel``` Struct kan de gebruiker zelf aan of uit zetten welke notificaties ze binnen krijgen en wij notificaties kunnen sorteren. Via de ```AndroidNotificationCenter.RegisterNotificationChannel(AndroidNotificationChannel channel)``` functie wodrt deze kanaal toegevoegd aan de telefoon.
 
 <img width="594" alt="image" src="https://user-images.githubusercontent.com/51416880/219604885-1dc33906-c7f5-4ffa-98ad-4e22bc47ecdd.png">
 
