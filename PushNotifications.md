@@ -11,7 +11,8 @@ var DistanceNotificationChannel = new AndroidNotificationChannel
     Importance = Importance.High
 };
 
-AndroidNotificationCenter.RegisterNotificationChannel(DistanceNotificationChannel);```
+AndroidNotificationCenter.RegisterNotificationChannel(DistanceNotificationChannel);
+```
 
 <img width="594" alt="image" src="https://user-images.githubusercontent.com/51416880/219604885-1dc33906-c7f5-4ffa-98ad-4e22bc47ecdd.png">
 
