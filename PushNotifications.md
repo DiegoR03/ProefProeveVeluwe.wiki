@@ -24,7 +24,17 @@ Importance = is hoe belangrijk de notificatie is (dit zullen we meestal op High 
 
 Via de AndroidNotification struct kunnen wij een notificatie in elkaar zetten en doorsturen via de ```AndroidNotificationCenter.SendNotification(AndroidNotification notification, string channelId)``` function.
 
-<img width="582" alt="image" src="https://user-images.githubusercontent.com/51416880/219612428-2a6c4799-a14a-40da-9301-f8af526c9c35.png">
+```
+var ClostToWaypointNotification = new AndroidNotification
+{
+    Title = "Veluwe Picknic",
+    Text = "Je bent nu dichtbij een minigame",
+    SmallIcon = "icon_0",
+    LargeIcon = "icon_1",
+};
+
+AndroidNotificationCenter.SendNotification(ClostToWaypointNotification, DistanceNotication);
+```
 
 Specificaties voor de ```AndroidNotification``` Struct <br />
 Title = Dit is de text boven aan het bericht in dikkegedrukte text. <br />
