@@ -24,7 +24,7 @@ Op deze pagina komen de notulen te staan!
 > Verder is er ook gewerkt aan de documentatie van het project.
 > Het prototype is niet afgekomen, maar deze staat voor maandag in de planning!
 
-###20-02-2023
+### 20-02-2023
 > Standup:
 >  Artists werken aan 3D modellen (Enviroment en dieren).
 >   Lucas: Gaat nu aan de 3d modellen van dieren werken
