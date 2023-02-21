@@ -15,6 +15,7 @@
 * [Pipeline](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Pipeline)
 
 ## **Dev Documentatie**
+* [GPS](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/PushNotifications)
 * [PushNotifications](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/PushNotifications)
 
 ## **Art Documentatie**
