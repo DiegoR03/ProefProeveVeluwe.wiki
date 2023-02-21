@@ -24,6 +24,29 @@ Op deze pagina komen de notulen te staan!
 > Verder is er ook gewerkt aan de documentatie van het project.
 > Het prototype is niet afgekomen, maar deze staat voor maandag in de planning!
 
+###20-02-2023
+> Standup:
+>  Artists werken aan 3D modellen (Enviroment en dieren).
+>   Lucas: Gaat nu aan de 3d modellen van dieren werken
+>   Noa: Gaat werken aan de character schetesen en enviroment.
+>   Faye:
+>   Wim: Zal de laatste paar character schetsen afmaken.
+>  Developers zullen aan hun to-do's werken.
+>   Bob: Gaat documentatie maken voor de GPS en Diego helpen
+>   Diego: Gaat verder met de waypoint distance check maken voor de GPS
+>   Robin: Gaat verder werken aan de notification system.
+
+> Standdown:
+>  De artists hebben goed gewerkt aan hun to-do's, er zijn meerdere 3D modellen gemaakt 
+>   Lucas: Heeft 3D modellen gemaakt voor de dieren in het project
+>   Noa: Heeft meerdere character schetsen gemaakt en is bezig geweest met de enviroment
+>   Faye:
+>   Wim: Heeft de laatste paar schetsen afgemaakt en is begonnen an zijn persoonlijke one-page
+>  Developers zullen aan hun to-do's werken.
+>   Bob: Heeft wat documentatie gemaakt, heeft wat kleine changes gemaakt aan zijn GPS en Diego geholpen
+>   Diego: Is verder gegaan aan de waypoint distance check, en heeft een probleem gevonden met de coordinaten
+>   Robin: Heeft verder gewerkt aan de notification system. Deze is bijna af!
+
 
 
 
