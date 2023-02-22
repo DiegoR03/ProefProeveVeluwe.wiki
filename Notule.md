@@ -47,6 +47,30 @@ Op deze pagina komen de notulen te staan!
 >   Diego: Is verder gegaan aan de waypoint distance check, en heeft een probleem gevonden met de coordinaten
 >   Robin: Heeft verder gewerkt aan de notification system. Deze is bijna af!
 
+### 21-02-2023
+> Standup:
+>  Artists:
+> 	Noa: wil vandaag laatste documenten afronden van de individuele opdracht en hopelijk beginnen met een character model.
+> 	Wim: Gaat vandaag beginnen met de das model en probeert ook alle individuele opdrachten af te hebben.
+> 	Faye: wil vandaag verder werken aan de schetsen van de UI
+> 	Lucas: Gaat verder met het 3D model van het hert.
+
+>  Developers
+> 	Robin: Gaat vandaag een pull-request maken en kijken of hij een manier kan vinden om een mini-game te maken zonder de gps uit te zetten.
+> 	Bob: is aan het kijken of hij de map voor elkaar kan krijgen, en kijkt of hij hierbij kan in/en uit zoomen
+> 	Diego: wil vandaag esearch gaan doen naar de latitude and longitude binnen unity en hoe dat precies werkt
+
+> Standdown:
+>  Artists:
+> 	Noa: Heeft alle schetsen afgemaakt en heeft documentatie gemaakt. Ook is er een klein beginnetje gemaakt aan het 3D model voor de vos
+> 	Wim: Is begonnen aan het das model en alle documentatie.
+> 	Faye: Heeft gewerkt aan de schetsen van de UI.
+> 	Lucas: Heeft het hert ge-UV textured en in Unity gezet. OOk heeft hij een toon like shader op het model getest.
+
+>  Developers
+> 	Robin: Pull request is goed gekeurd, en heeft gewerkt om te kijken of je twee scenes in één kan laden binnen Unity.
+> 	Bob: Voornamelijk research gedaan naar manieren om de map visueel te maken binnen Unity. Morgen wil hij de opties presenteren aan de groep en hoe dat precies werkt.
+> 	Diego: Heeft voornamelijk research gedaan naar de coordinaten, en heeft wat kleine dingen getest.
 
 
 
