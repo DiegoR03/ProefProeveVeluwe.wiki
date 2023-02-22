@@ -55,7 +55,7 @@ Op deze pagina komen de notulen te staan!
 > 	Faye: wil vandaag verder werken aan de schetsen van de UI
 > 	Lucas: Gaat verder met het 3D model van het hert.
 
->  Developers
+>  Developers:
 > 	Robin: Gaat vandaag een pull-request maken en kijken of hij een manier kan vinden om een mini-game te maken zonder de gps uit te zetten.
 > 	Bob: is aan het kijken of hij de map voor elkaar kan krijgen, en kijkt of hij hierbij kan in/en uit zoomen
 > 	Diego: wil vandaag esearch gaan doen naar de latitude and longitude binnen unity en hoe dat precies werkt
