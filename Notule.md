@@ -105,4 +105,20 @@ Op deze pagina komen de notulen te staan!
 ***
 ## Sprint Retrospective:
 
+### Conclusie:
 
+> ### Wat ging er goed?
+>  - In het begin van de sprint hebben wij als team snel een concept bedacht waar wij mee konden werken en het ook allemaal mee eens waren.
+
+> ### Waar ben je trots op?
+>  - Het team had een goed werk tempo, wij hebben in deze sprint toch iets gemaakt waar de klant blij mee was!
+
+> ### Wat ging er minder goed?
+>  - Binnen het team was de communicatie best slecht. Taken en onderwerpen werden niet duidelijk besproken en er werd niet goed uitgesproken.
+
+> ### Wat kon beter?
+>  - De communicatie onderling en binnen het team kon zeker beter. Nu na de retrospective is de communicatie zeker wel verbeterd, maar dit is wel een punt om op te focussen in de volgende sprint.
+
+
+> ### Algemene Conclusie:
+>  - In het begin had het team veel last van de onderlinge slechte communicatie. Wij zijn hier voor gaan zitten als team en hebben een oplossing hierop gevonden. Wij moeten ook meer het concept uitwerken, er waren bepaalde punten zoals gameplay die nog wat belangrijke elementen mistten. Als team zullen wij een sprintdoel op moeten stellen zodat we niet zonder goal werken naar een eind product. Verder hebben wij als team wel de klant tevreden kunnen maken met het concept en product dat wij tot nu toe op hebben kunnen leveren.
