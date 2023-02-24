@@ -92,8 +92,8 @@ Op deze pagina komen de notulen te staan!
 > 	Faye: Heeft afspraken gemaakt en is verder gegaan met de UI
 > 	Lucas: Blockout uitgebereid en de layout design gemaakt.
 
->  Developers
-> 	Robin: Notification sustem afgemaakt en een nieuwe taak opgepakt
+>  Developers:
+> 	Robin: Notification system afgemaakt en een nieuwe taak opgepakt
 > 	Bob: Heeft de gyroscoop afgemaakt en heeft Diego's taak overgenomen
 > 	Diego: Heeft gewerkt aan de waypoints en heeft een nieuwe taak opgepakt
 
