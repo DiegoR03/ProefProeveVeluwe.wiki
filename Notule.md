@@ -72,7 +72,30 @@ Op deze pagina komen de notulen te staan!
 > 	Bob: Voornamelijk research gedaan naar manieren om de map visueel te maken binnen Unity. Morgen wil hij de opties presenteren aan de groep en hoe dat precies werkt.
 > 	Diego: Heeft voornamelijk research gedaan naar de coordinaten, en heeft wat kleine dingen getest.
 
+### 22-02-2023
+> Standup:
+>  Artists:
+> 	Noa: schetsen uploaden, kiezen welk design van vos gebruiken
+> 	Wim: verder met das model
+> 	Faye: vandaag afspraken maar over definitief opdrachten
+> 	Lucas: vandaag verder aan vos model en kiezen welke shader + animaties
 
+>  Developers
+> 	Robin: gaat verder aan de notificatie functie
+> 	Bob: diego helpen distance, mini game werkend
+> 	Diego: zal vandaag verder werken aan de waypoint system, vandaag moet af
+
+> Standdown:
+>  Artists:
+> 	Noa: Heeft de schetsen geupload en is bezig geweest met de vos.
+> 	Wim: Is verder gegaan met het das model
+> 	Faye: Heeft afspraken gemaakt en is verder gegaan met de UI
+> 	Lucas: Blockout uitgebereid en de layout design gemaakt.
+
+>  Developers
+> 	Robin: Notification sustem afgemaakt en een nieuwe taak opgepakt
+> 	Bob: Heeft de gyroscoop afgemaakt en heeft Diego's taak overgenomen
+> 	Diego: Heeft gewerkt aan de waypoints en heeft een nieuwe taak opgepakt
 
 ***
 ## Sprint Review;
