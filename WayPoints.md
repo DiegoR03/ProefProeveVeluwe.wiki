@@ -1,6 +1,6 @@
 # WayPoints
 
-Binnen Unity hebben wij ervoor gezorg dat je waypoint makkelijk kan toevoegen en aanmaken. Door gebruik te maken van ```Scriptable Objects``` kunnen wij objects aanmaken met andere values die dezelfde functies hebben. Op deze manier kunnen wij als developers makkelijke de coordinated van waypoint invoeren zonder dat wij die slordig in de code zetten.<br/>
+Binnen Unity hebben wij ervoor gezorg dat je waypoint makkelijk kan toevoegen en aanmaken. Door gebruik te maken van ```Scriptable Objects``` kunnen wij objects aanmaken met andere values die dezelfde `functies `hebben. Op deze manier kunnen wij als developers makkelijke de coordinated van waypoint invoeren zonder dat wij die slordig in de code zetten.<br/>
 
 Dit is de code die wij gebruiken om deze waypoint objects aan te maken.
 ```cs
