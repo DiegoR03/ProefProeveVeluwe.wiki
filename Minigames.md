@@ -23,4 +23,14 @@ if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.
 
 Daarna plaatsen we een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
 
+```cs
+HappinessBar.value += Time.deltaTime/PetTime;
+        
+var hitPosition = _hit.point;
+PetHand.transform.position = new Vector3(hitPosition.x, hitPosition.y, PetHand.transform.position.z);
+
+_isPetted = true;
+PetHand.SetActive(true);
+```
+
 ### Voeren
