@@ -1,1 +1,26 @@
 # Minigames
+
+We hebben twee minigames om de gebruiker te vermaken
+
+### Aaien
+Via de aai functie kan de speler het dier aaien er wordt van de camera een raycast getekend en als die contact maakt met een collider die de Pettable tag heeft. Als eerste kijken of er een finger op het scherm zit.
+
+```cs
+if (Input.touchCount <= 0)
+{
+    PetHand.SetActive(false);
+    return;
+}
+```
+^^^Check to see if there is a finger on the screen^^^
+
+We kijken dan of de raycast contact heeft gemaakt en of het contact heeft gemaakt met het ding waarmee we willen intracteren
+
+```cs
+_ray = _mainCamera.ScreenPointToRay(Input.touches[0].position);
+if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.CompareTag("Pettable")) return;
+```
+
+Daarna plaatsen we een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
+
+### Voeren
