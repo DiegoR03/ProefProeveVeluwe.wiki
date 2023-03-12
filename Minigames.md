@@ -2,6 +2,8 @@
 
 We hebben twee minigames om de gebruiker te vermaken
 
+### Aaien en Voeden
+
 ### Aaien
 Via de aai functie kan de speler het dier aaien er wordt van de camera een raycast getekend en als die contact maakt met een collider die de Pettable tag heeft. Als eerste kijken of er een finger op het scherm zit.
 
