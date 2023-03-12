@@ -43,3 +43,14 @@ var touch = Input.GetTouch(0);
 var touchPosition = _camera.ScreenToWorldPoint(touch.position);
 _hit.transform.position = new Vector3(touchPosition.x,touchPosition.y, _hit.transform.position.z);
 ```
+^^^Logic to execute when all checks return false^^^
+
+We kijken daarna of het dier deze voedsel wel kan op eten
+
+```cs
+private void OnTriggerStay(Collider other)
+{
+    if (other.gameObject != FoodNum[RequiredFoodNum].gameObject) return;
+    HungerBar.value += Time.deltaTime/FeedTime;
+}
+```
