@@ -8,7 +8,6 @@ We hebben twee minigames om de gebruiker te vermaken
 ```cs
 if (Input.touchCount <= 0)
 {
-    PetHand.SetActive(false);
     return;
 }
 ```
@@ -18,15 +17,12 @@ We kijken dan of de raycast contact heeft gemaakt en of het contact heeft gemaak
 
 ```cs
 _ray = _mainCamera.ScreenPointToRay(Input.touches[0].position);
-if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.CompareTag("Pettable")) return;
+if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.CompareTag("-Pettable/Food-")) return;
 ```
 ^^^Check to see if we hit our target^^^
 
 ### Aaien
-Via de aai functie kan de speler het dier aaien
-
-
-Daarna plaatsen we een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
+Via de aai functie kan de speler het dier aaien. We plaatsen een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
 
 ```cs
 HappinessBar.value += Time.deltaTime/PetTime;
@@ -40,3 +36,10 @@ PetHand.SetActive(true);
 ^^^Logic to execute when all checks return false^^^
 
 ### Voeren
+Via de voeren functie kan de speler voedsel slepen naar het dier om het te voeren. 
+
+```cs
+var touch = Input.GetTouch(0);
+var touchPosition = _camera.ScreenToWorldPoint(touch.position);
+_hit.transform.position = new Vector3(touchPosition.x,touchPosition.y, _hit.transform.position.z);
+```
