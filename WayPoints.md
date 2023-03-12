@@ -1,6 +1,6 @@
 # WayPoints
 
-Binnen Unity hebben wij ervoor gezorg dat je waypoint makkelijk kan toevoegen en aanmaken. Door gebruik te maken van ```Scriptable Objects``` kunnen wij objects aanmaken met andere values die dezelfde `functies `hebben. Op deze manier kunnen wij als developers makkelijke de coordinated van waypoint invoeren zonder dat wij die slordig in de code zetten.<br/>
+Binnen Unity hebben wij ervoor gezorg dat je waypoint makkelijk kan toevoegen en aanmaken. Door gebruik te maken van ```Scriptable Objects``` kunnen wij objects aanmaken met andere values die dezelfde functies hebben. Op deze manier kunnen wij als developers makkelijke de coordinated van waypoint invoeren zonder dat wij die slordig in de code zetten.<br/>
 
 Dit is de code die wij gebruiken om deze waypoint objects aan te maken.
 ```cs
@@ -18,7 +18,7 @@ public class GPSWayPointsData : ScriptableObject
 }
 ```
 <br/>
-Zoals je ziet gebruiken wij drie verschillende values; ```WaypointName``` , ```LongitudeValue``` en ```LatitudeValue``` . Deze values begruiken wij om 'real-life' data om te zetten in Unity data.<br/>
+Zoals je ziet gebruiken wij drie verschillende values; `WaypointName`, `LongitudeValue` en `LatitudeValue`. Deze values begruiken wij om 'real-life' data om te zetten in Unity data.<br/>
 * WaypointName = Is de naam van de waypoint, op deze manier kunnen wij de waypoint beter onderscheiden. <br/>
 * LongitudeValue= Is de longitude coordinate value die wij gebruiken van de echte wereld. <br/>
 * LatitudeValue= Is de latitude coordinate value die wij gebruiken van de echte wereld.
