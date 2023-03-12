@@ -17,6 +17,7 @@
 ## **Dev Documentatie**
 * [GPS Debug Window](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/GPS-Debug-Window)
 * [PushNotifications](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/PushNotifications)
+* [Minigames](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Minigames)
 
 ## **Art Documentatie**
 
