@@ -1,11 +1,7 @@
 # GitFlow
 
-### Hoe werken wij met git?
-
-### Waar maken wij branches voor en wanneer worden deze weer gemerged? 
-Wij maken voor elke feature een aparte branch aan. Pas als deze helemaal werken zonder bugs zullen deze gepushed worden naar develop
-
-### Wie is waar verantwoordelijk voor?
+## Wie is waar verantwoordelijk voor?
+Wij werken binnen het team met bepaalde taken.
 * Lead Artist: Lucas
 * Lead Developer: Bob
 * Scrum master: Noa
