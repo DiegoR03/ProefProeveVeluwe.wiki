@@ -1,4 +1,4 @@
-## GitFlow
+# GitFlow
 
 ### Hoe werken wij met git?
 
@@ -16,9 +16,9 @@ Wij maken voor elke feature een aparte branch aan. Pas als deze helemaal werken 
 * Notulist: Diego
  
 
-### Werken wij al met pull requests? Wie keurt deze goed? 
-Wij werken met pull requests vanuit github! Deze worden goedgekeurd door de Lead Developer.
+## Pull Request
+Wij werken met pull requests vanuit github! Deze worden goedgekeurd door de Lead Developer of door een developer die niet heeft gewerkt aan die branch.
 
-### Welke assets worden gecommit? En wat houden wij buiten de repo?
+## Welke assets worden gecommit? En wat houden wij buiten de repo?
 
-### Hoe gaan wij om met grote files?
+## Hoe gaan wij om met grote files?
