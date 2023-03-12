@@ -1,1 +1,9 @@
-Hier komt het functioneel ontwerp van het project te staan
+## Inleiding
+Op deze pagina beschrijven wij het functionele ontwerp van onze game "veluweVerkenner". Deze game is een proef project voor ons het eind-project genaamd de "proeve van bekwaamheid".
+
+## Doelgroep
+De primaire doelgroep zijn kinderen van 3 tot 12 jaar oud. Er is voor deze doelgroep gekozen om de kinderen zich snel vervelen tijdens zo een grote wandeling zonder activiteiten. De secundaire doelgroep zijn de volwassenen die bij deze kinderen lopen. Om de ouders ook een beetje te vermaken tijdens de wandeling zorgen wij ervoor dat er binnen de game ook leuke weetjes zijn. Op deze manier is deze game gemaakt voor alle leeftijden!
+
+## Doel van het project
+Deze game wordt gemaakt voor 'B&B de Koffietuin' oftewel Ber-Bas. Ber-Bas is een Bed&Breakfast gelegen in de Beekbergen, en organiseert wandelingen in de omgeving voor toeristen die de Veluwe komen bezoeken. Doormiddel van deze game wil Ber-Bas proberen om deze wandeltocht aantrekkelijk en leuker te maken voor gezinnen met kleine kinderen.
+
