@@ -20,6 +20,7 @@ We kijken dan of de raycast contact heeft gemaakt en of het contact heeft gemaak
 _ray = _mainCamera.ScreenPointToRay(Input.touches[0].position);
 if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.CompareTag("Pettable")) return;
 ```
+^^^Check to see if we hit our target^^^
 
 Daarna plaatsen we een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
 
@@ -32,5 +33,6 @@ PetHand.transform.position = new Vector3(hitPosition.x, hitPosition.y, PetHand.t
 _isPetted = true;
 PetHand.SetActive(true);
 ```
+^^^Logic to execute when all checks return false^^^
 
 ### Voeren
