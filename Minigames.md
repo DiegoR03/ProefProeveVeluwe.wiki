@@ -36,7 +36,7 @@ PetHand.SetActive(true);
 ^^^Logic to execute when all checks return false^^^
 
 ### Voeren
-Via de voeren functie kan de speler voedsel slepen naar het dier om het te voeren. 
+Via de voeren functie kan de speler voedsel slepen naar het dier om het te voeren. Hiermee verslepen we het voedsel en geven we het een nieuwe positie in de world space
 
 ```cs
 var touch = Input.GetTouch(0);
