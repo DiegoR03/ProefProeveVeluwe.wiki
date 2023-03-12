@@ -3,9 +3,7 @@
 We hebben twee minigames om de gebruiker te vermaken
 
 ### Aaien en Voeden
-
-### Aaien
-Via de aai functie kan de speler het dier aaien er wordt van de camera een raycast getekend en als die contact maakt met een collider die de Pettable tag heeft. Als eerste kijken of er een finger op het scherm zit.
+ er wordt van de camera een raycast getekend en als die contact maakt met een collider die de Pettable tag heeft. Als eerste kijken of er een finger op het scherm zit.
 
 ```cs
 if (Input.touchCount <= 0)
@@ -23,6 +21,10 @@ _ray = _mainCamera.ScreenPointToRay(Input.touches[0].position);
 if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.CompareTag("Pettable")) return;
 ```
 ^^^Check to see if we hit our target^^^
+
+### Aaien
+Via de aai functie kan de speler het dier aaien
+
 
 Daarna plaatsen we een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
 
