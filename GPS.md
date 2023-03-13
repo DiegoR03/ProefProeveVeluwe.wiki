@@ -7,7 +7,7 @@ The GPS data gets updated from one GPS script and other scripts that need the de
 
 ## GPS Debug Window 
 
-The GPS debug Window is made to help development. Via the debug window we can see the device's current location. The debug script takes the current GPS values from the GPS getter script.
+The GPS debug Window is made to help development. Via the debug window we can see the device's current location. The debug script takes the current GPS values from the GPS getter script and makes that data visible trough a simple UI window.
 
 ```Cs
         private void UpdateDebugWindow()
