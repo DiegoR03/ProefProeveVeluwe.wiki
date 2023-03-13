@@ -22,7 +22,7 @@ if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.
 ^^^Check to see if we hit our target^^^
 
 ### Aaien
-Via de aai functie kan de speler het dier aaien. We plaatsen een hand op het contact punt en begginen we met het timen hoe lang het dier geaait wordt
+Via de aai functie kan de speler het dier aaien. We plaatsen een hand op het contact punt met een ```Pettable``` en begginen we met het timen hoe lang het dier geaait wordt
 
 ```cs
 HappinessBar.value += Time.deltaTime/PetTime;
