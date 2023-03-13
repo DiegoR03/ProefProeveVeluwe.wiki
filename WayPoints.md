@@ -24,7 +24,7 @@ Zoals je ziet gebruiken wij drie verschillende values; `WaypointName`, `Longitud
 * LatitudeValue= Is de latitude coordinate value die wij gebruiken van de echte wereld.
 <br/>
 
-![image](https://user-images.githubusercontent.com/54799111/224552192-eff3435f-db76-4805-9e82-4b5937f4a239.png =100)<br/>
+![image](https://user-images.githubusercontent.com/54799111/224552192-eff3435f-db76-4805-9e82-4b5937f4a239.png=100)<br/>
 
 Nadat wij deze waypoint hebben aangemaakt zetten we deze in een lijst, op deze manier kunnen wij een 'route' vormen met de waypoint naar onze keuze. Dit doen wij in de ```GPSRoutes``` script.<br/>
 
