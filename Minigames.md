@@ -22,7 +22,7 @@ if (!Physics.Raycast(_ray, out _hit) || _hit.collider == null || !_hit.collider.
 ^^^Check to see if we hit our target^^^
 
 ### Aaien
-Via de aai functie kan de speler het dier aaien. We plaatsen een hand op het contact punt met een ```Pettable``` en begginen we met het timen hoe lang het dier geaait wordt
+Via de aai functie kan de speler het dier aaien. We plaatsen een hand op het contact punt met een ```Pettable``` tag en begginen we met het timen hoe lang het dier geaait wordt
 
 ```cs
 HappinessBar.value += Time.deltaTime/PetTime;
@@ -36,7 +36,7 @@ PetHand.SetActive(true);
 ^^^Logic to execute when all checks return false^^^
 
 ### Voeren
-Via de voeren functie kan de speler voedsel slepen naar het dier om het te voeren. Hiermee verslepen we het voedsel en geven we het een nieuwe positie in de world space
+Via de voer functie kan de speler voedsel slepen met de ```Food``` tag naar het dier om het te voeren. Hiermee verslepen we het voedsel en geven we het een nieuwe positie in de world space
 
 ```cs
 var touch = Input.GetTouch(0);
