@@ -1,17 +1,24 @@
 ## GPS
 
+The GPS data gets updated from one GPS script and other scripts that need the devices current GPS data can 
+
+<img src=https://user-images.githubusercontent.com/55579218/224684828-d39f4c5a-4ab1-4601-892b-773c31cd57b4.png width= 40% height = auto>
 
 
 ## GPS Debug Window 
 
-The GPS debug Window is made to help development. Via the debug window we can see if longitude and latitude input values stay accurate and we can tweak them when they do not match anymore. It also sets up a good starting point for our project.
+The GPS debug Window is made to help development. Via the debug window we can see the device's current location. The debug script takes the current GPS values from the GPS getter script.
 
 ```Cs
-private void UpdateGPSData()
-{
-    //Returns the current Longitude and Latitude value of the device the application runs 
-    _currentLatitude = Input.location.lastData.latitude;
-    _currentLongitude = Input.location.lastData.longitude;
-};
+        private void UpdateDebugWindow()
+        {
+            //Access granted to GPS values and it has been initialized
+            GPSStatus.text = "Running";
+
+            latitudeValue.text = _GPSData.CurrentLatitude.ToString();
+            longitudeValue.text = _GPSData.CurrentLongitude.ToString(); altitudeValue.text = _GPSData.CurrentAltitude.ToString();
+            horizontalAccuracyValue.text = _GPSData.HorizontalAccuracy.ToString();
+            timeStampValue.text = _GPSData.TimeStamp.ToString();
+        }
 ```
 
