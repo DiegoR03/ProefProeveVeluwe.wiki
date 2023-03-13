@@ -15,7 +15,7 @@
 * [Pipeline](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Pipeline)
 
 ## **Dev Documentatie**
-* [GPS Debug Window](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/GPS-Debug-Window)
+* [GPS](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/GPS-Debug-Window)
 * [PushNotifications](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/PushNotifications)
 * [Minigames](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/Minigames)
 * [WayPoints](https://github.com/DiegoR03/ProefProeveVeluwe/wiki/WayPoints)
