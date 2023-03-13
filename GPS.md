@@ -17,7 +17,7 @@ The GPS debug Window is made to help development. Via the debug window we can se
 
             latitudeValue.text = _GPSData.CurrentLatitude.ToString();
             longitudeValue.text = _GPSData.CurrentLongitude.ToString(); 
-altitudeValue.text = _GPSData.CurrentAltitude.ToString();
+            altitudeValue.text = _GPSData.CurrentAltitude.ToString();
             horizontalAccuracyValue.text = _GPSData.HorizontalAccuracy.ToString();
             timeStampValue.text = _GPSData.TimeStamp.ToString();
         }
