@@ -3,7 +3,7 @@
 We hebben twee minigames om de gebruiker te vermaken
 
 ### Aaien en Voeden
- er wordt van de camera een raycast getekend en als die contact maakt met een collider die de Pettable/Food tag heeft. Als eerste kijken of er een finger op het scherm zit.
+ er wordt van de camera een raycast getekend en als die contact maakt met een ```Collider``` die de Pettable/Food tag heeft. Als eerste kijken of er een finger op het scherm zit.
 
 ```cs
 if (Input.touchCount <= 0)
@@ -13,7 +13,7 @@ if (Input.touchCount <= 0)
 ```
 ^^^Check to see if there is a finger on the screen^^^
 
-We kijken dan of de raycast contact heeft gemaakt en of het contact heeft gemaakt met het ding waarmee we willen intracteren
+We kijken dan of de ```Raycast``` contact heeft gemaakt en of het contact heeft gemaakt met het ding waarmee we willen intracteren
 
 ```cs
 _ray = _mainCamera.ScreenPointToRay(Input.touches[0].position);
