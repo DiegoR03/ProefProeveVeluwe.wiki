@@ -23,3 +23,9 @@ The GPS debug Window is made to help development. Via the debug window we can se
         }
 ```
 
+## Coordinate Checker
+
+The coordinate checker calculates the distance between the current longitude and latitude of the current device to the longitude and latitude of a list of waypoints with the haversine formula.
+
+<img src=https://user-images.githubusercontent.com/55579218/224704790-e30880ed-8fa7-4c82-bf5c-fa818b06b75e.png width= 40% height = auto>
+
