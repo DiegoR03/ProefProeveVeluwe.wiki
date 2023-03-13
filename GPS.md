@@ -1,4 +1,8 @@
-# GPS Debug Window
+## GPS
+
+
+
+## GPS Debug Window 
 
 The GPS debug Window is made to help development. Via the debug window we can see if longitude and latitude input values stay accurate and we can tweak them when they do not match anymore. It also sets up a good starting point for our project.
 
