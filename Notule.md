@@ -1,4 +1,8 @@
 Op deze pagina komen de notulen te staan!
+* Daily Stand up
+* Sprint planningen
+* Sprint Review
+* Sprint Retrospective
 
 ## Stand-up/downs:
 
