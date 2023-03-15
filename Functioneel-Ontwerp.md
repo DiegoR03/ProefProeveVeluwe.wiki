@@ -21,7 +21,8 @@ De eerste minigame die wij hebben verzonnen is het aaien van dieren. Zodra je bi
 <img src = https://user-images.githubusercontent.com/54799111/225337988-980284b4-e92c-4ab0-9bd8-be0814144103.png width=40% height=auto>
 
 ### Minigame Twee: Voeren
-De tweede minigame die wij hebben verzonnen is het voeren van dieren. Deze miniga,e heeft de zelfde functie als het aaien; zodra je bij een waypoint komt is er een kans at dit je minigame is. Wanneer je start met spelen krijg je ook een dier te zien, alleen krijg je hier eerst een mand met eten te zien. In deze mand bevind zich wat eten dat je aan het dier kan voeren. ZOdra je het dier genoeg hebt gevoerd dat wordt het dier blij en is de minigame klaar.
+De tweede minigame die wij hebben verzonnen is het voeren van dieren. Deze miniga,e heeft de zelfde functie als het aaien; zodra je bij een waypoint komt is er een kans at dit je minigame is. Wanneer je start met spelen krijg je ook een dier te zien, alleen krijg je hier eerst een mand met eten te zien. In deze mand bevind zich wat eten dat je aan het dier kan voeren. ZOdra je het dier genoeg hebt gevoerd dat wordt het dier blij en is de minigame klaar.<br/>
+
 <img src = https://user-images.githubusercontent.com/54799111/225338097-470f2e7b-1827-4573-be87-93a94588c9e5.png width=40% height=auto>
 
 
