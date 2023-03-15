@@ -17,13 +17,10 @@ Binnen de game zijn er twee verschillende mini-games; Het voeren van dieren, en 
 <img src = https://user-images.githubusercontent.com/54799111/225336676-a996d200-c791-4828-b8f2-a90a5b7a81d3.png width=20% height=auto>
 
 ### Minigame één: Voeren
-
+<img src = https://user-images.githubusercontent.com/54799111/225338097-470f2e7b-1827-4573-be87-93a94588c9e5.png width=60% height=auto>
 
 ### Minigame twee: Aaien
-<img src = https://user-images.githubusercontent.com/54799111/225335838-53aeca3f-46a5-4db9-af14-a867580750dd.png width=60% height=auto>
-
-
-
+<img src = https://user-images.githubusercontent.com/54799111/225337988-980284b4-e92c-4ab0-9bd8-be0814144103.png width=60% height=auto>
 
 
 
