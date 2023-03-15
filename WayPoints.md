@@ -45,7 +45,7 @@ public class GPSRoutes : ScriptableObject
     }
 }
 ```
-Deze lijst is aanpasbaar, dus je kan elke sequence aan waypoint hier in plaatsen in elke volgorde.
+Deze lijst is aanpasbaar, dus je kan elke sequence aan waypoints hier in plaatsen in elke volgorde.
 
 <img src= "https://user-images.githubusercontent.com/54799111/224552406-6c1885d9-8c3c-4bed-a6e0-1e9a48784d60.png" width=45% height=auto>
 
