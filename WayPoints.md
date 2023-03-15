@@ -29,8 +29,7 @@ Zoals je ziet gebruiken wij drie verschillende values; `WaypointName`, `Longitud
 
 Nadat wij deze waypoint hebben aangemaakt zetten we deze in een lijst, op deze manier kunnen wij een 'route' vormen met de waypoint naar onze keuze. Dit doen wij in de ```GPSRoutes``` script.<br/>
 
-![image](https://user-images.githubusercontent.com/54799111/225322322-e0d26b77-dfc8-4526-8d1c-974b3cd11244.png)
-
+<img src="https://user-images.githubusercontent.com/54799111/225322322-e0d26b77-dfc8-4526-8d1c-974b3cd11244.png" width=45% height=auto><br/>
 
 Dit is de code die wij gebruiken om alle waypoints in een lijst te zetten.
 ```Cs
