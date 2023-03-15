@@ -7,3 +7,13 @@ De primaire doelgroep zijn kinderen van 3 tot 12 jaar oud. Er is voor deze doelg
 ## Doel van het project
 Deze game wordt gemaakt voor 'B&B de Koffietuin' oftewel Ber-Bas. Ber-Bas is een Bed&Breakfast gelegen in de Beekbergen, en organiseert wandelingen in de omgeving voor toeristen die de Veluwe komen bezoeken. Doormiddel van deze game wil Ber-Bas proberen om deze wandeltocht aantrekkelijk en leuker te maken voor gezinnen met kleine kinderen.
 
+## Gameplay
+Het idee achter deze game is dat de speler waypoint bezoekt terwijl hij/zij de route afloopt! Bij elke waypoint kunnen ze punten verdienen die leiden tot een prijs aan het eind van de wandeling.
+Bij elke waypoint kan de speler ervoor kiezen om een mini-game te spelen, deze zal bij elke waypoint net iets anders zijn.
+Deze mini-games worden op een map aangegeven voor de speler zodat die weet wanner deze game beschikbaar is om te spelen. Dit zal zijn in de vorm van een notificatie op het apparaat dat wordt gebruikt. 
+Zodra je de hele route hebt afgelopen en bij de laatste waypoint bent krijg je te zien welke mini-games je hebt gespeeld en hoeveel punten je hebt verzameld.
+
+Binnen de game zijn er twee verschillende mini-games; Het voeren van dieren, en aaien van dieren. Deze hebben steeds andere dieren en animaties.
+
+
+
