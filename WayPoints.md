@@ -29,7 +29,7 @@ Zoals je ziet gebruiken wij drie verschillende values; `WaypointName`, `Longitud
 
 Nadat wij deze waypoint hebben aangemaakt zetten we deze in een lijst, op deze manier kunnen wij een 'route' vormen met de waypoint naar onze keuze. Dit doen wij in de ```GPSRoutes``` script.<br/>
 
-Dit is de code die wij gebruikenom alle waypoint in een lijst te zetten.
+Dit is de code die wij gebruiken om alle waypoints in een lijst te zetten.
 ```Cs
 [CreateAssetMenu(fileName = "GPSRoutes", menuName = "GPSRoute", order = 1)]
 public class GPSRoutes : ScriptableObject
@@ -43,6 +43,7 @@ public class GPSRoutes : ScriptableObject
     }
 }
 ```
+Deze lijst is aanpasbaar, dus je kan elke sequence aan waypoint hier in plaatsen in elke volgorde.
 
 <img src= "https://user-images.githubusercontent.com/54799111/224552406-6c1885d9-8c3c-4bed-a6e0-1e9a48784d60.png" width=45% height=auto>
 
