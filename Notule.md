@@ -124,7 +124,7 @@ Op deze pagina komen de notulen te staan!
 * >   Bob: Heeft gewerkt aan de Gps en oplossingen gevonden.
 * >   Diego: Heeft samen met Lucas de sprint review gepresenteerd en heeft notules afgemaakt.
 
-### **Vakantie 24-02-2023 >> 05-03-2023**
+### **Vakantie 24-02-2023 > 05-03-2023**
 
 ### 06-03-2023
 > Standup: <br/>
