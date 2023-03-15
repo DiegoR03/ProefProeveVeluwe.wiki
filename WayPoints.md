@@ -17,6 +17,7 @@ public class GPSWayPointsData : ScriptableObject
     public Double LatitudeValue => latitudeValue;
 }
 ```
+<img src="https://user-images.githubusercontent.com/54799111/224552192-eff3435f-db76-4805-9e82-4b5937f4a239.png" width=45% height=auto><br/>
 
 Zoals je ziet gebruiken wij drie verschillende values; `WaypointName`, `LongitudeValue` en `LatitudeValue`. Deze values gebruiken wij om 'real-life' data om te zetten in Unity data.<br/>
 * WaypointName = Is de naam van de waypoint, op deze manier kunnen wij de waypoint beter onderscheiden. <br/>
