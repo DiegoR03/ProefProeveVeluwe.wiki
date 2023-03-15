@@ -15,5 +15,14 @@ Zodra je de hele route hebt afgelopen en bij de laatste waypoint bent krijg je t
 
 Binnen de game zijn er twee verschillende mini-games; Het voeren van dieren, en aaien van dieren. Deze hebben steeds andere dieren en animaties.
 
+### Minigame één: Voeren
+
+
+### Minigame twee: Aaien
+<img src = https://user-images.githubusercontent.com/54799111/225335838-53aeca3f-46a5-4db9-af14-a867580750dd.png width=40% height=auto>
+
+
+
+
 
 
