@@ -13,7 +13,7 @@ Op deze pagina komen de notulen te staan!
 >  Begonnen aan project backlog vullen.
 >  Game concept verder uitgewerkt en ideeën gemaakt.
 
-### 17-02-2-2023:
+### 17-02-2023:
 > Standup: <br/>
 > Vandaag zullen de artists werken aan hun persoonlijke opdrachten. Zij zullen ook wat losse taken opppaken zoals een block-out maken van het project.
 > De developers zullen werken aan het notificatie systeem, het waypoint systeem en documentatie over deze features.
