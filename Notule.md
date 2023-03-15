@@ -303,7 +303,7 @@ Op deze pagina komen de notulen te staan!
 https://docs.google.com/presentation/d/1AF594ooaFWMX8l7Jympi_azbZQFnnFyK/edit#slide=id.p4 
 
 ***
-## Sprint Retrospective:
+## Sprint 1 Retrospective:
 
 ### Conclusie:
 
