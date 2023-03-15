@@ -14,6 +14,7 @@ Deze mini-games worden op een map aangegeven voor de speler zodat die weet wanne
 Zodra je de hele route hebt afgelopen en bij de laatste waypoint bent krijg je te zien welke mini-games je hebt gespeeld en hoeveel punten je hebt verzameld.
 
 Binnen de game zijn er twee verschillende mini-games; Het voeren van dieren, en aaien van dieren. Deze hebben steeds andere dieren en animaties.
+<img src = https://user-images.githubusercontent.com/54799111/225336676-a996d200-c791-4828-b8f2-a90a5b7a81d3.png width=40% height=auto>
 
 ### Minigame één: Voeren
 
