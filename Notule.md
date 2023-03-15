@@ -284,7 +284,7 @@ Op deze pagina komen de notulen te staan!
 * >   Faye: Zal verder oefenen in blender om het beter onder de knie te krijgen.
 * >   Lucas: Heeft een herkansing voor Nederlands examen en wil daarna verder werken aan de animatie van de struiken.
 
->  **Developers: **
+>  **Developers:**
 * >   Robin: Heeft een herkansing voor Nederlands examen en gaat daarna verder werken aan de mini-game manager.
 * >   Bob: Wilt even controleren wat de developers allemaal precies in moeten leveren en gaat daarna werken aan zijn examen presentaties.
 * >   Diego: Heeft een herkansing voor Nederlands examen en gaat daarna werken aan de UI.
