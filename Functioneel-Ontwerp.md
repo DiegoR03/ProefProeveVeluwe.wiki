@@ -16,7 +16,7 @@ Zodra je de hele route hebt afgelopen en bij de laatste waypoint bent krijg je t
 Binnen de game zijn er twee verschillende mini-games; Het voeren van dieren, en aaien van dieren. Deze hebben steeds andere dieren en animaties. 
 
 ### Minigame Één: Aaien
-De eerste minigame die wij hebben verzonnen is het aaien van dieren. Zodra je bij een waypoint komt krijg je de kans dat dit een mini-game is die je kan spelen. Zodra je op spelen klikt krijg je een dier op jouw scherm te zien die je kan aaien, dit kan je doen door over je scherm heen te vegen met je vinger.
+De eerste minigame die wij hebben verzonnen is het aaien van dieren. Zodra je bij een waypoint komt krijg je de kans dat dit een mini-game is die je kan spelen. Zodra je op spelen klikt krijg je een dier op jouw scherm te zien die je kan aaien, dit kan je doen door over je scherm heen te vegen met je vinger. <br/>
 <img src = https://user-images.githubusercontent.com/54799111/225337988-980284b4-e92c-4ab0-9bd8-be0814144103.png width=40% height=auto>
 
 ### Minigame Twee: Voeren
