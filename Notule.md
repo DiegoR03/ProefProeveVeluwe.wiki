@@ -326,3 +326,27 @@ https://docs.google.com/presentation/d/1AF594ooaFWMX8l7Jympi_azbZQFnnFyK/edit#sl
 
 > ### Algemene Conclusie:
 >  - In het begin had het team veel last van de onderlinge slechte communicatie. Wij zijn hier voor gaan zitten als team en hebben een oplossing hierop gevonden. Wij moeten ook meer het concept uitwerken, er waren bepaalde punten zoals gameplay die nog wat belangrijke elementen mistten. Als team zullen wij een sprintdoel op moeten stellen zodat we niet zonder goal werken naar een eind product. Verder hebben wij als team wel de klant tevreden kunnen maken met het concept en product dat wij tot nu toe op hebben kunnen leveren.
+
+## Sprint Review 2
+
+https://docs.google.com/presentation/d/1nlkQY4aGtLtPN6Zs35UHcsVIrhV1JRM_q-SEeUtunks/edit#slide=id.g21dfb3ff427_0_150
+
+## Sprint 2 Retrospective:
+
+### Conclusie:
+
+> ### Wat ging er goed?
+
+
+> ### Waar ben je trots op?
+
+> ### Wat ging er minder goed?
+
+
+> ### Wat kon beter?
+
+
+
+> ### Algemene Conclusie:
+
+
