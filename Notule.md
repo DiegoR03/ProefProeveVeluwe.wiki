@@ -336,17 +336,18 @@ https://docs.google.com/presentation/d/1nlkQY4aGtLtPN6Zs35UHcsVIrhV1JRM_q-SEeUtu
 ### Conclusie:
 
 > ### Wat ging er goed?
-
+> - Product ziet er goed uit, we hebben iets mooi kunnen opleveren in de tijd die we hadden. En de presentatie is goed afgerond.
 
 > ### Waar ben je trots op?
+> - Omgeving en style zagen er allemaal goed uit. De art was netjes en goed uitgewerkt. En natuurlijk de start screen van Noa ;).
 
 > ### Wat ging er minder goed?
-
+> - Implentatie was rommelig en kon beter geplanned worden. We kwamen best laat met een build, dus dat moet eerder getest worden.
 
 > ### Wat kon beter?
-
+> - Communicatie en structuur. Er was veel verwarring in Unity en Trello. Er waren dubbele mappen en objecten stonden verkeerd, en binnen trello waren er dubbele to-do's of kaarten die niet gebruikt werden. Daarnaast kon de communicatie nog iets beter, dat voorkomt verwarring.
 
 
 > ### Algemene Conclusie:
-
+> - In het algemeen heeft het team flinke verbeteringen gemaakt vergeleken met de eerste sprint. Voor het volgende project zullen er wel goede afspraken moeten worden gemaakt. Het communiceren voor het uploaden en implementeren zal verbetered moeten worden en dus automatisch de communicatie hiervoor ook. Daarbuiten heeft het team een goed product opgeleverd en een goede presentatie gemaakt. Zeker iets om trots op te zijn.
 
